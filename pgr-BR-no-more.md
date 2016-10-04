@@ -6,7 +6,9 @@ python csvutil.py csvjson -t -i 2 _DB_TABLE_.csv  >  _DB_TABLE_.json
 
 ----
 
-## use Python (for analysis and prototyping)
+## use iPython (for analysis and prototyping)
+
+- ``_DB_TABLE_`` := database table
 
 ```python
 import json
