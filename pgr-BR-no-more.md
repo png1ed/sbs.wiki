@@ -42,7 +42,7 @@ BR_counts = [len(re.findall(rgex_BR, r[fld]))  for r in Recs  for fld in Fields]
 
 
 ## SPECIAL CASE: enclose 'subjectarea' values in P tags
-## !! Note: 'u' (for *Unicode* chars in the JSON data)
+## !! NOTE: 'u' (for *Unicode* chars in the JSON data)
 ## !! [In the APP, need to change 'subjectarea' from a *textarea* to *rich-text editor*]
 for r in Recs:
   fld = 'subjectarea'
@@ -65,7 +65,7 @@ Fields_TMPL = ",\n".join([
 ])
 
 ## generate SQL
-## !! Note 'u' (for *Unicode* chars in the JSON data)
+## !! NOTE: 'u' (for *Unicode* chars in the JSON data)
 SQL = "\n".join([
   (u'UPDATE _DB_TABLE_ SET ' + Fields_TMPL + ' WHERE id={id};').format(**r)
   for r in Recs
