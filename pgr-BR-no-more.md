@@ -36,7 +36,7 @@ subjectarea
 
 
 ## count number of BR tags
-BR_counts = [len(re.findall(rgex_BR, r[fld]))  for r in Recs  for fld in Fields]
+BR_counts = [len(rgex_BR.findall(r[fld]))  for r in Recs  for fld in Fields]
 # sum(BR_counts) == 5190
 
 
