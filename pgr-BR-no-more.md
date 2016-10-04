@@ -21,10 +21,9 @@ Recs = json.loads( open('_DB_TABLE_.json', 'r').read() )
 # len(Recs) == 403
 
 
-## define/compile reg exps for BR tag; P tags that are 'blank'; TAB char
+## define/compile reg exps for BR tag, and for P tags that are 'blank'
 rgex_BR = re.compile(r'<BR\s*/>', re.I)
 rgex_PP = re.compile(r'<P>\s*(&NBSP;\s*)*\s*</P>', re.I)
-rgex_TAB = re.compile(r'\t')
 
 
 ## define list of fields
@@ -54,9 +53,9 @@ for r in Recs:
 #######################################
 for r in Recs:
   for fld in Fields:
-    val = rgex_BR.sub('</P><P>', r[fld])  # main
-    val = rgex_PP.sub('', val)            # post-processing (found empirically!)
-    r[fld] = rgex_TAB.sub('', val)
+    val = rgex_BR.sub('</P><P>', r[fld])  # NOTE: MAIN objective!
+    val = rgex_PP.sub('', val)            # some clean-up (determined empirically!)
+    r[fld] = val.replace('\t', '')        # remove TAB chars
 
 
 ## build a 'template' from Fields
