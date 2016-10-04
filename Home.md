@@ -1,0 +1,1 @@
+- A wiki of _code snippets_ (mainly in _**Python**_), some of which may be useful to other people . . .
