@@ -1,7 +1,7 @@
 ## convert CSV data-file to JSON data-file
 
 ```bash
-$$ python csvutil.py csvjson -t -i 2 _DB_TABLE_.csv  >  _DB_TABLE_.json
+python csvutil.py csvjson -t -i 2 _DB_TABLE_.csv  >  _DB_TABLE_.json
 ```
 
 ----
