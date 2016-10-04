@@ -17,7 +17,7 @@ import json
 import re
 
 ## load JSON data-file into Python
-Recs = json.loads( open('FILE.json', 'r').read() )
+Recs = json.loads( open('_DB_TABLE_.json', 'r').read() )
 # len(Recs) == 403
 
 
