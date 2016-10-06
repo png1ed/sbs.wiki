@@ -2,19 +2,16 @@
 
 ----
 
-## convert CSV data-file to JSON data-file
-
-```bash
-python csvutil.py csvjson -t -i 2 _DB_TABLE_.csv  >  _DB_TABLE_.json
-```
-
-----
-
 ## use iPython (for analysis and prototyping)
 
 ```python
+## convert CSV data-file to JSON data-file
+! python csvutil.py csvjson -t -i 2 _DB_TABLE_.csv  >  _DB_TABLE_.json
+
+
 import json
 import re
+
 
 ## load JSON data-file into Python
 Recs = json.loads( open('_DB_TABLE_.json', 'r').read() )
