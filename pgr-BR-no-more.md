@@ -1,1 +1,1 @@
-See: https://github.com/png1/py/blob/master/sbs/pgr/convert-BR-tags-to-P.py
+Moved to: https://github.com/png1/pub/tree/master/sbs/pgr/projects/convert-BR-to-P
